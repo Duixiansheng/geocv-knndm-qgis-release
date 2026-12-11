@@ -1,0 +1,15 @@
+[general]
+name=GeoCV Workbench
+description=Native and CAST kNNDM spatial folds with prediction-domain diagnostics.
+about=Native Ward kNNDM runs in QGIS Python with SciPy. A separate reference tool calls an independently installed R, CAST 1.2.0 and sf. Includes tools for fold design and prediction-domain diagnostics.
+version=0.4.0
+qgisMinimumVersion=3.44
+qgisMaximumVersion=3.99
+experimental=True
+author=GeoCV Workbench contributors
+email=
+category=Vector
+hasProcessingProvider=yes
+homepage=https://github.com/Duixiansheng/geocv-knndm-qgis
+repository=https://github.com/Duixiansheng/geocv-knndm-qgis
+tracker=https://github.com/Duixiansheng/geocv-knndm-qgis/issues
